@@ -1,0 +1,16 @@
+[00:00:02.419] Server  LOG     ✓ Ready in 1284ms
+[00:00:13.980] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:27.915] Browser LOG     API response: {"text":"I'm sorry, I don't have enough information in the current documentation to answer that. Please check the official Resend docs or contact support."}
+[00:04:44.539] Server  ERROR   (node:20484) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[00:04:46.941] Server  LOG     Prepared 15 chunks from: https://resend.com/
+[00:04:49.311] Server  LOG     Prepared 2 chunks from: https://resend.com/a16z
+[00:04:50.912] Server  LOG     Prepared 5 chunks from: https://resend.com/about
+[00:04:53.262] Server  LOG     Prepared 2 chunks from: https://resend.com/accel
+[00:04:55.359] Server  LOG     Prepared 2 chunks from: https://resend.com/alliance
+[00:04:58.753] Server  LOG     Prepared 15 chunks from: https://resend.com/astro
+[00:05:00.487] Server  LOG     Prepared 13 chunks from: https://resend.com/aws-lambda
+[00:05:02.780] Server  LOG     Prepared 2 chunks from: https://resend.com/basecase
+[00:05:04.262] Server  LOG     Prepared 9 chunks from: https://resend.com/blog
+[00:05:05.844] Server  LOG     Prepared 1 chunks from: https://resend.com/brand
+[00:06:57.737] Server  ERROR   Ingest error: PineconeBadRequestError: Vector dimension 768 does not match the dimension of the index 1024

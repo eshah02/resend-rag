@@ -1,0 +1,67 @@
+/* [project]/app/globals.css [app-client] (css) */
+body {
+  color: #111;
+  background-color: #fff;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+.container {
+  width: 100%;
+  max-width: 600px;
+  padding: 40px 20px;
+}
+
+.chat-box {
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  height: 175px;
+  margin-bottom: 20px;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.message {
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+.user-message {
+  color: #0070f3;
+}
+
+.ai-message {
+  color: #000;
+}
+
+.input-group {
+  gap: 10px;
+  display: flex;
+}
+
+input {
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  flex: 1;
+  padding: 12px;
+  font-size: 16px;
+}
+
+button {
+  color: #fff;
+  cursor: pointer;
+  background-color: #000;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 24px;
+  font-weight: 600;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+/*# sourceMappingURL=app_globals_71f961d1.css.map*/
